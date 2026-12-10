@@ -1,0 +1,166 @@
+.product-details-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+}
+
+.back-to-products {
+  display: inline-block;
+  margin-bottom: 30px;
+  color: #333;
+  text-decoration: none;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.back-to-products:hover {
+  text-decoration: underline;
+}
+
+.product-details-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  align-items: start;
+}
+
+.product-details-image {
+  width: 100%;
+  height: 500px;
+  background-color: #f7f7f7;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.product-details-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.product-details-content {
+  padding: 20px 0;
+}
+
+.product-details-category {
+  display: inline-block;
+  margin-bottom: 12px;
+  color: #777;
+  font-size: 14px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.product-details-content h1 {
+  margin-bottom: 20px;
+  font-size: 32px;
+  font-weight: 600;
+  color: #222;
+}
+
+.product-details-price {
+  margin-bottom: 25px;
+  font-size: 28px;
+  font-weight: 600;
+  color: #222;
+}
+
+.product-details-description {
+  margin-bottom: 25px;
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+}
+
+.product-details-stock {
+  margin-bottom: 25px;
+  font-size: 15px;
+  color: #555;
+}
+
+.product-details-button {
+  padding: 14px 30px;
+  border: none;
+  border-radius: 6px;
+  background-color: #222;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.product-details-button:hover {
+  background-color: #444;
+}
+
+.product-details-message,
+.product-details-error {
+  padding: 40px 20px;
+  text-align: center;
+  font-size: 16px;
+}
+
+.product-details-error {
+  color: #c0392b;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .product-details-container {
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .product-details-image {
+    height: 350px;
+  }
+
+  .product-details-content h1 {
+    font-size: 26px;
+  }
+
+  .product-details-price {
+    font-size: 24px;
+  }
+
+  .product-details-page {
+    padding: 25px 16px;
+  }
+}
+
+.cart-success-message {
+  margin-top: 12px;
+  padding: 10px 14px;
+  color: #256029;
+  background-color: #e8f5e9;
+  border: 1px solid #b7dfb9;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.add-to-cart-btn {
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  background-color: #2d2d2d;
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.add-to-cart-btn:hover {
+  background-color: #444;
+  transform: translateY(-1px);
+}
+
+.add-to-cart-btn:active {
+  transform: translateY(0);
+}
+
+.add-to-cart-btn:focus-visible {
+  outline: 2px solid #777;
+  outline-offset: 3px;
+}

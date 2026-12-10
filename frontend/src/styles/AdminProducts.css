@@ -1,0 +1,147 @@
+.admin-products-page {
+  min-height: 100vh;
+  padding: 60px 20px;
+  background: #f8f8f8;
+}
+
+.admin-products-container {
+  max-width: 850px;
+  margin: auto;
+  background: #ffffff;
+  padding: 45px;
+  border-radius: 14px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+}
+
+.admin-products-header {
+  margin-bottom: 35px;
+}
+
+.admin-products-header span {
+  display: inline-block;
+  color: #9f1239;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.admin-products-header h1 {
+  font-size: 36px;
+  color: #222;
+  margin-bottom: 12px;
+}
+
+.admin-products-header p {
+  color: #777;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+.admin-product-form {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.form-group label {
+  font-size: 14px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 14px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 15px;
+  font-family: inherit;
+  background: #fff;
+  outline: none;
+  transition: border-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  border-color: #9f1239;
+  box-shadow: 0 0 0 3px rgba(159, 18, 57, 0.08);
+}
+
+.form-group textarea {
+  resize: vertical;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.admin-submit-button {
+  margin-top: 10px;
+  padding: 16px;
+  background: #9f1239;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+.admin-submit-button:hover:not(:disabled) {
+  background: #881337;
+  transform: translateY(-2px);
+}
+
+.admin-submit-button:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.admin-success,
+.admin-error {
+  padding: 15px;
+  border-radius: 8px;
+  margin-bottom: 25px;
+  font-size: 14px;
+}
+
+.admin-success {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+  color: #166534;
+}
+
+.admin-error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+@media (max-width: 600px) {
+  .admin-products-page {
+    padding: 30px 15px;
+  }
+
+  .admin-products-container {
+    padding: 25px;
+  }
+
+  .admin-products-header h1 {
+    font-size: 28px;
+  }
+
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,72 @@
+.hero {
+  min-height: 85vh;
+  display: flex;
+  align-items: center;
+  padding: 80px 8%;
+  background: #f8f8f8;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-label {
+  display: inline-block;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  color: #9f1239;
+  margin-bottom: 25px;
+}
+
+.hero-content h1 {
+  font-size: clamp(45px, 6vw, 75px);
+  line-height: 1.15;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+.hero-content h1 span {
+  color: #9f1239;
+}
+
+.hero-content p {
+  font-size: 18px;
+  line-height: 1.8;
+  color: #666;
+  max-width: 550px;
+  margin-bottom: 35px;
+}
+
+.hero-button {
+  display: inline-block;
+  text-decoration: none;
+  background-color: #9f1239;
+  color: #ffffff;
+  padding: 15px 30px;
+  border-radius: 6px;
+  font-size: 16px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.hero-button:hover {
+  background-color: #881337;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .hero {
+    min-height: 70vh;
+    padding: 60px 6%;
+  }
+
+  .hero-content h1 {
+    font-size: 48px;
+  }
+
+  .hero-content p {
+    font-size: 16px;
+  }
+}
